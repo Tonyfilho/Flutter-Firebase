@@ -112,6 +112,6 @@ minSdk = 19 ///versão minima do firebase.
 targetSdk = flutter.targetSdkVersion
 versionCode = flutter.versionCode
 versionName = flutter.versionName
-multiDeskEnabled true
+multiDexEnabled true
 
     }
